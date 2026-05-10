@@ -6,7 +6,7 @@ services:
   # Database admin (Adminer): http://localhost:8080
   # Email preview (Mailcatcher): http://localhost:1080
   proxy:
-    image: traefik:3.6
+    image: traefik:v3.7
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
     ports:
